@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faculty Profile</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to bottom right, #f4e8ff, #f9f6ff);
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            padding: 20px;
+        }
+
+        h1 {
+            color: white;
+            background: linear-gradient(to right, #5e3d9a, #7a4fcf);
+            text-align: center;
+            padding: 10px;
+            font-size: 20px;
+            border-radius: 8px;
+            width: 100%;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+        }
+
+        .faculty-card {
+            background: #ffffffcc;
+            border-radius: 15px;
+            padding: 15px 20px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            max-width: 500px;
+            width: 100%;
+            font-size: 14px;
+        }
+
+        .faculty-heading {
+            color: #4a2e7f;
+            font-size: 16px;
+            margin-bottom: 8px;
+        }
+
+        .faculty-img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #6a40b7;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+        }
+
+        ul.list-style {
+            list-style: none;
+            padding: 0;
+        }
+
+        ul.list-style li {
+            background: #f3eaff;
+            padding: 6px 12px;
+            margin: 4px 0;
+            border-radius: 6px;
+            box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+            font-weight: bold;
+            color: #4a2e7f;
+            font-size: 13px;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 90%;
+            margin: 8px auto;
+            background: #ffffff;
+            border-radius: 6px;
+            overflow: hidden;
+        }
+
+        table, td {
+            border: 1px solid #d6b5ff;
+        }
+
+        td {
+            padding: 8px;
+            text-align: left;
+            font-size: 13px;
+        }
+
+        hr {
+            margin: 15px 0;
+            border: none;
+            height: 2px;
+            background-color: #d6b5ff;
+        }
+
+        h4 {
+            color: #4a2e7f;
+            font-size: 15px;
+            margin: 5px 0;
+        }
+    </style>
+</head>
+<body>
+<div>
+    <h1>Faculty Profile</h1>
+    <div class="faculty-card">
+        <table align="center">
+            <tr>
+                <td>
+                    <h4 class="faculty-heading">Welcome to the Faculty Dashboard</h4>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <img src="Faculty_media/Faculty Profile.jpg" alt="Faculty" class="faculty-img">
+                </td>
+                <td>
+                    You can manage student results and view courses here.<br>
+                    Stay updated and keep your dashboard organized efficiently.
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <ul class="list-style">
+                        <li>My Courses</li>
+                        <li>Student List</li>
+                        <li>Update Results</li>
+                    </ul>
+                </td>
+            </tr>
+        </table>
+        <hr>
+        <center><h4>Faculty Details</h4></center>
+        <table>
+            <tr>
+                <td><b>Name</b></td>
+                <td><b>Email</b></td>
+            </tr>
+            <tr>
+                <td><b>Sneha</b></td>
+                <td><u>Sneha@univ.edu</u></td>
+            </tr>
+            <tr>
+                <td><i>Department</i></td>
+                <td><u>Computer Science Engineering</u></td>
+            </tr>
+        </table>
+    </div>
+</div>
+</body>
+</html>

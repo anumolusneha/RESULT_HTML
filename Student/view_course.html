@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>View Courses</title>
+  <style>
+    body {
+        font-family: Arial, sans-serif;
+        background: linear-gradient(to bottom right, #f4e8ff, #f9f6ff);
+        margin: 0;
+        padding: 0;
+    }
+
+    header {
+        background: linear-gradient(to right, #5e3d9a, #7a4fcf);
+        color: white;
+        padding: 20px;
+        text-align: center;
+        box-shadow: 0 3px 6px rgba(0,0,0,0.15);
+    }
+
+    nav {
+        background-color: #4a2e7f;
+        padding: 12px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav a {
+        color: #ffd86b;
+        text-decoration: none;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+    nav a:hover {
+        text-decoration: underline;
+        color: #ffffff;
+    }
+
+    .page-title {
+        color: #4a2e7f;
+        text-align: center;
+        margin: 25px 0;
+    }
+
+    .filters-container {
+        background: white;
+        padding: 15px;
+        border-radius: 8px;
+        box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+        max-width: 600px;
+        margin: 0 auto 25px;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .filters-container label {
+        color: #4a2e7f;
+        font-weight: bold;
+    }
+
+    .filters-container select {
+        padding: 8px 12px;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        font-size: 14px;
+        outline: none;
+        transition: 0.3s;
+    }
+
+    .filters-container select:focus {
+        border-color: #7a4fcf;
+        box-shadow: 0 0 5px rgba(122,79,207,0.5);
+    }
+
+    .courses-table {
+        width: 100%;
+        border-collapse: collapse;
+        background: white;
+        border-radius: 8px;
+        overflow: hidden;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    .courses-table th, 
+    .courses-table td {
+        border: 1px solid #ddd;
+        padding: 10px;
+        text-align: center;
+    }
+
+    .courses-table th {
+        background: linear-gradient(to right, #4a2e7f, #6a40b7);
+        color: white;
+    }
+
+    .courses-table tr:nth-child(even) {
+        background-color: #f3eaff;
+    }
+
+    @media (max-width: 768px) {
+        .filters-container {
+            flex-direction: column;
+            align-items: stretch;
+        }
+        .courses-table th, .courses-table td {
+            font-size: 0.9rem;
+            padding: 8px;
+        }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+    <h1>View Courses</h1>
+</header>
+
+<nav>
+    <a href="student_index.html">Home</a>
+    <a href="#">Profile</a>
+    <a href="#">Courses</a>
+    <a href="#">Results</a>
+</nav>
+
+<!-- Academic Year & Semester Selection -->
+<div class="filters-container">
+    <label for="academic-year">Academic Year:</label>
+    <select id="academic-year">
+      <option value="2025-26">2025-26</option>
+      <option value="2024-25" selected>2024-25</option>
+      <option value="2023-24">2023-24</option>
+      <option value="2022-23">2022-23</option>
+    </select>
+
+    <label for="semester">Semester:</label>
+    <select id="semester">
+      <option value="Odd semester">Odd semester</option>
+      <option value="Even semester">Even semester</option>
+    </select>
+</div>
+
+<table class="courses-table">
+    <thead>
+      <tr>
+        <th>Course Code</th>
+        <th>Title</th>
+        <th>Faculty</th>
+        <th>Credits</th>
+        <th>Section</th>
+        <th>AY</th>
+        <th>Semester</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>24sc102</td>
+        <td>AI&ML</td>
+        <td>Dr.Ahammad</td>
+        <td>6</td>
+        <td>105</td>
+        <td>2025-26</td>
+        <td>2</td>
+      </tr>
+      <tr>
+        <td>MA201</td>
+        <td>Mathematics</td>
+        <td>Prof.Suresh</td>
+        <td>4</td>
+        <td>109</td>
+        <td>2025-26</td>
+        <td>2</td>
+      </tr>
+      <tr>
+        <td>24SE504</td>
+        <td>Front End Development</td>
+        <td>Dr. Satish</td>
+        <td>4</td>
+        <td>104</td>
+        <td>2025-26</td>
+        <td>3</td>
+      </tr>
+      <tr>
+        <td>24SE505</td>
+        <td>OOPS</td>
+        <td>Dr. Jordhan</td>
+        <td>3</td>
+        <td>103</td>
+        <td>2025-26</td>
+        <td>3</td>
+      </tr>
+      <tr>
+        <td>24SE506</td>
+        <td>Operating System</td>
+        <td>Dr. Venkateswar</td>
+        <td>2</td>
+        <td>102</td>
+        <td>2025-26</td>
+        <td>3</td>
+      </tr>
+    </tbody>
+</table>
+
+</body>
+</html>

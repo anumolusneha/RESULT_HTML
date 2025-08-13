@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Profile</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to bottom right, #f4e8ff, #f9f6ff);
+            color: #333;
+            text-align: center;
+        }
+
+        h1 {
+            background: linear-gradient(to right, #4a2e7f, #6a40b7);
+            padding: 15px;
+            margin: 20px auto;
+            width: 50%;
+            border-radius: 10px;
+            box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.2);
+            color: white;
+        }
+
+        .profile-card {
+            background-color: white;
+            color: black;
+            width: 60%;
+            margin: auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+        }
+
+        .profile-card img {
+            width: 150px;
+            padding: 15px;
+            background-color: white;
+            border-radius: 10px;
+            border: 5px solid #4a2e7f;
+        }
+
+        .buttons {
+            margin-top: 15px;
+        }
+
+        .buttons button {
+            background: linear-gradient(to right, #ffd86b, #ffcc33);
+            border: none;
+            padding: 10px 15px;
+            border-radius: 15px;
+            margin: 5px;
+            color: #4a2e7f;
+            cursor: pointer;
+            font-weight: bold;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+            transition: 0.3s;
+        }
+
+        .buttons button:hover {
+            background: linear-gradient(to right, #ffcc33, #e6b800);
+            transform: translateY(-2px);
+        }
+
+        table {
+            margin: 20px auto;
+            border-collapse: collapse;
+            background-color: white;
+            width: 70%;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0px 2px 10px rgba(0,0,0,0.1);
+        }
+
+        table, th, td {
+            border: 1px solid #ddd;
+            padding: 10px;
+        }
+
+        table thead th {
+            background: linear-gradient(to right, #4a2e7f, #6a40b7);
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f3eaff;
+        }
+
+        .section {
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>ADMIN PROFILE</h1>
+
+    <div class="profile-card">
+        <img src="Admin_media/profile.jpg" alt="Admin Icon">
+        <div>
+            <p>Welcome to admin profile page<br>
+               Here you can see admin info<br>
+               All info taken by the admin only
+            </p>
+            <div class="buttons">
+                <button>🔹 Manage User</button>
+                <button>🔹 Post Notification</button>
+                <button>🔹 View Logs</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h1>ADMIN DETAILS</h1>
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>ID</th>
+                    <th>Email</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Sneha</td>
+                    <td>121</td>
+                    <td>sneha@klu.in</td>
+                </tr>
+                <tr>
+                    <td>Nanditha</td>
+                    <td>122</td>
+                    <td>nanditha@klu.in</td>
+                </tr>
+                <tr>
+                    <td>Sandhya</td>
+                    <td>123</td>
+                    <td>sandhya@klu.in</td>
+                </tr>
+                <tr>
+                    <td>Sree</td>
+                    <td>124</td>
+                    <td>sree@klu.in</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+</body>
+</html>

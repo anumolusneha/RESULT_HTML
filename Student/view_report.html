@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>View Report</title>
+  <style>
+    /* General page style */
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to bottom right, #f4e8ff, #f9f6ff);
+      margin: 0;
+      padding: 20px;
+      color: #4a2e7f;
+    }
+
+    .page-title {
+      text-align: center;
+      color: #4a2e7f;
+      margin-bottom: 30px;
+      font-weight: bold;
+      font-size: 2rem;
+    }
+
+    /* Summary cards container */
+    .summary-cards {
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      flex-wrap: wrap;
+      margin-bottom: 40px;
+      max-width: 900px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    /* Individual card styles */
+    .card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.12);
+      padding: 20px 30px;
+      width: 220px;
+      text-align: center;
+      color: #4a2e7f;
+      transition: box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      box-shadow: 0 5px 15px rgba(74,46,127,0.4);
+    }
+
+    .card h2 {
+      margin: 0 0 15px;
+      font-size: 1.4rem;
+      font-weight: 700;
+    }
+
+    /* Value styles with color variants */
+    .value {
+      font-size: 2.4rem;
+      font-weight: 700;
+      margin: 0;
+    }
+
+    /* Card color variants */
+    .card-green .value.pass {
+      color: #2e7d32; /* Dark green */
+    }
+
+    .card-blue .value {
+      color: #4a2e7f; /* Dark purple-blue */
+    }
+
+    .card-purple .value {
+      color: #7a4fcf; /* Medium purple */
+    }
+
+    /* Chart container */
+    .chart-container {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .chart-title {
+      color: #4a2e7f;
+      font-weight: bold;
+      text-align: center;
+      margin-bottom: 25px;
+      font-size: 1.5rem;
+    }
+
+    /* Bar chart wrapper */
+    .bar-chart-wrapper {
+      display: flex;
+      justify-content: space-around;
+      align-items: flex-end;
+      gap: 20px;
+      padding: 0 10px;
+    }
+
+    /* Individual bar item */
+    .bar-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      color: #4a2e7f;
+      font-weight: 600;
+      width: 110px;
+    }
+
+    /* Bar style */
+    .bar {
+      width: 40px;
+      background: linear-gradient(to top, #6a40b7, #4a2e7f);
+      border-radius: 6px 6px 0 0;
+      transition: background 0.3s ease;
+      box-shadow: 0 3px 8px rgba(74,46,127,0.3);
+    }
+
+    /* Bar label */
+    .bar-label {
+      margin-top: 10px;
+      font-size: 0.9rem;
+      text-align: center;
+      word-wrap: break-word;
+      line-height: 1.2;
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      .summary-cards {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .bar-chart-wrapper {
+        flex-wrap: wrap;
+        gap: 15px;
+      }
+
+      .bar-item {
+        width: 80px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1 class="page-title">Performance Report</h1>
+
+  <div class="summary-cards">
+    <div class="card card-green">
+      <h2>Pass/Fail</h2>
+      <p class="value pass">Pass</p>
+    </div>
+    <div class="card card-blue">
+      <h2>Average Score</h2>
+      <p class="value">74.5%</p>
+    </div>
+    <div class="card card-purple">
+      <h2>Best Course</h2>
+      <p class="value">Mathematics</p>
+    </div>
+  </div>
+
+  <div class="chart-container">
+    <h2 class="chart-title">Score Distribution</h2>
+    <div class="bar-chart-wrapper">
+      <div class="bar-item">
+        <div class="bar" style="height: 200px;"></div>
+        <span class="bar-label">Operating System</span>
+      </div>
+      <div class="bar-item">
+        <div class="bar" style="height: 167.5px;"></div>
+        <span class="bar-label">Oops</span>
+      </div>
+      <div class="bar-item">
+        <div class="bar" style="height: 137.5px;"></div>
+        <span class="bar-label">Front End Development</span>
+      </div>
+      <div class="bar-item">
+        <div class="bar" style="height: 230px;"></div>
+        <span class="bar-label">Mathematics</span>
+      </div>
+      <div class="bar-item">
+        <div class="bar" style="height: 180px;"></div>    
+        <span class="bar-label">AI&ML</span>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

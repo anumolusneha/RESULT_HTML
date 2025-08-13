@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Student Profile</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: linear-gradient(to bottom right, #f4e8ff, #f9f6ff);
+        margin: 0;
+        padding: 0;
+    }
+
+    header {
+        background: linear-gradient(to right, #5e3d9a, #7a4fcf);
+        color: white;
+        padding: 20px;
+        text-align: center;
+        box-shadow: 0 3px 6px rgba(0,0,0,0.15);
+    }
+
+    nav {
+        background-color: #4a2e7f;
+        padding: 12px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav a {
+        color: #ffd86b;
+        text-decoration: none;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+    nav a:hover {
+        text-decoration: underline;
+        color: #ffffff;
+    }
+
+    .container {
+        max-width: 600px;
+        margin: 40px auto;
+        background: white;
+        padding: 25px;
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        text-align: center;
+    }
+
+    h1 {
+        color: #4a2e7f;
+        margin-bottom: 10px;
+    }
+
+    .subtitle {
+        color: #7a4fcf;
+        font-weight: bold;
+        margin-bottom: 20px;
+    }
+
+    .profile-img {
+        width: 120px;
+        height: 120px;
+        border-radius: 50%;
+        border: 4px solid #7a4fcf;
+        margin-bottom: 15px;
+    }
+
+    .buttons {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+        margin-bottom: 25px;
+    }
+
+    .btn {
+        background: linear-gradient(to right, #ffd86b, #ffcc33);
+        border: none;
+        padding: 10px 15px;
+        border-radius: 8px;
+        font-size: 14px;
+        font-weight: bold;
+        cursor: pointer;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        transition: 0.3s;
+    }
+
+    .btn:hover {
+        background: linear-gradient(to right, #ffcc33, #e6b800);
+        transform: translateY(-2px);
+    }
+
+    .btn-link {
+        color: #4a2e7f;
+        text-decoration: none;
+    }
+
+    .checkmark {
+        color: #4a2e7f;
+        margin-right: 5px;
+    }
+
+    h2 {
+        color: #4a2e7f;
+        margin-top: 20px;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 15px;
+    }
+
+    th, td {
+        border: 1px solid #ddd;
+        padding: 10px;
+        text-align: left;
+    }
+
+    th {
+        background: linear-gradient(to right, #4a2e7f, #6a40b7);
+        color: white;
+    }
+
+    td a {
+        color: #6a40b7;
+        text-decoration: none;
+    }
+
+    td a:hover {
+        text-decoration: underline;
+    }
+
+    /* Responsive tweaks */
+    @media (max-width: 600px) {
+        .container {
+            margin: 20px;
+            padding: 15px;
+        }
+        h1 {
+            font-size: 1.4rem;
+        }
+        .btn {
+            width: 100%;
+            text-align: center;
+        }
+        table th, table td {
+            font-size: 0.9rem;
+            padding: 8px;
+        }
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Student Profile</h1>
+</header>
+
+<nav>
+    <a href="student_index.html">Home</a>
+    <a href="#">Profile</a>
+    <a href="#">Courses</a>
+    <a href="#">Results</a>
+</nav>
+
+<div class="container">
+    <img class="profile-img" src="Public_media/student.jpeg" alt="Student Profile" />
+    <div class="subtitle">This is Student space.</div>
+
+    <div class="buttons">
+        <button class="btn"><span class="checkmark">✓</span> <a href="#" class="btn-link">View Courses</a></button>
+        <button class="btn"><span class="checkmark">✓</span> <a href="#" class="btn-link">View Report</a></button>
+        <button class="btn"><span class="checkmark">✓</span> <a href="#" class="btn-link">View Results</a></button>
+    </div>
+
+    <h2>Student Details</h2>
+    <table>
+        <tr>
+            <th>Name</th>
+            <td>Sneha</td>
+        </tr>
+        <tr>
+            <th>Email</th>
+            <td><a href="mailto:sneha@gmail.com">sneha@gmail.com</a></td>
+        </tr>
+        <tr>
+            <th>Roll No.</th>
+            <td>2400032254</td>
+        </tr>
+    </table>
+</div>
+
+</body>
+</html>
